@@ -24,9 +24,13 @@ docker run --rm -p 8080:8080 hello-microservice-java-springboot
 mvn spring-boot:run
 ```
 
-## Verification
+## Quick tests
 
 ```bash
 curl -sf http://localhost:8080/health
 curl -sf http://localhost:8080/hello
 ```
+
+## License
+
+This code is released under the MIT License. See LICENSE file.
